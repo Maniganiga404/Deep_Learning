@@ -1,0 +1,27 @@
+
+experiment:
+  name: "Decision Tree Pruning"
+  dataset: "Breast Cancer"
+
+data:
+  test_size: 0.2
+  validation_size: 0.2
+  random_state: 42
+
+pre_pruning:
+  max_depth: 4
+  min_samples_split: 10
+  min_samples_leaf: 5
+
+post_pruning:
+  criterion: "gini"
+
+evaluation:
+  average: "weighted"
+
+visualization:
+  figure_width: 20
+  figure_height: 10
+
+results:
+  output_file: "results/pruning_results.csv"
